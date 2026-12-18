@@ -244,6 +244,154 @@
     .js .reveal,.js .hero p.lead,.js .hero-actions,.js .hero-stats,.js .hero h1 .line span,.js .steps li{opacity:1!important;transform:none!important}
     .steps::after{height:calc(100% - 48px)!important}
   }
+  /* ===== Fresher resume builder (scoped) ===== */
+  #resume-builder{background:linear-gradient(160deg,#0b2545 0%,#13315c 60%,#0e5e6f 100%);color:#fff;padding:6rem 0;position:relative;overflow:hidden}
+  #resume-builder::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(20,184,166,.28),transparent 65%);top:-200px;right:-160px;pointer-events:none}
+  #resume-builder .rf-head{position:relative;max-width:720px}
+  #resume-builder .rf-head h2{color:#fff}
+  #resume-builder .rf-head p{color:#c9d7ea;margin-top:.85rem;font-size:1.05rem}
+  #resume-builder .rf-tagline{display:inline-block;margin-top:1.1rem;background:rgba(126,227,210,.14);color:var(--aqua);border:1px solid rgba(126,227,210,.35);border-radius:999px;padding:.35rem .85rem;font-size:.82rem;font-weight:600}
+  #resume-builder .rf-layout{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:2rem;align-items:start;margin-top:2.5rem}
+  #resume-builder .rf-form-col{background:#fff;color:var(--ink);border-radius:20px;padding:1.6rem;box-shadow:0 30px 60px -30px rgba(0,0,0,.5)}
+  #resume-builder .rf-stepper{display:grid;grid-template-columns:repeat(4,1fr);gap:.45rem;list-style:none;margin-bottom:1.3rem}
+  #resume-builder .rf-step{display:flex;flex-direction:column;align-items:flex-start;gap:.35rem;background:#f4f7fb;border:1px solid var(--line);border-radius:12px;padding:.6rem .65rem;font:inherit;font-size:.78rem;font-weight:600;color:var(--muted);cursor:pointer;text-align:left}
+  #resume-builder .rf-num{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:#dfe6f1;color:var(--navy);font-size:.75rem;font-weight:800}
+  #resume-builder .rf-step.is-active{background:var(--navy);border-color:var(--navy);color:#fff}
+  #resume-builder .rf-step.is-active .rf-num{background:var(--teal);color:#fff}
+  #resume-builder .rf-step.is-done .rf-num{background:#bfe9e1;color:var(--teal-d)}
+  #resume-builder .rf-pane{display:grid;gap:.2rem}
+  #resume-builder .rf-pane[hidden]{display:none}
+  #resume-builder .rf-pane h3{color:var(--navy);font-size:1.2rem;font-weight:800;margin-bottom:.2rem}
+  #resume-builder .rf-hint{color:var(--muted);font-size:.9rem;margin-bottom:.6rem}
+  #resume-builder .rf-sub{color:var(--navy);font-size:.95rem;font-weight:800;margin-top:1rem}
+  #resume-builder .rf-grid2,#rf-modal .rf-grid2{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+  #resume-builder .rf-fld,#rf-modal .rf-fld{display:grid;gap:.4rem;font-size:.85rem;font-weight:600;color:var(--navy);margin-top:.7rem}
+  #resume-builder .rf-grid2 .rf-fld,#rf-modal .rf-grid2 .rf-fld{margin-top:0}
+  #resume-builder input,#resume-builder select,#resume-builder textarea,#rf-modal input,#rf-modal select{font:inherit;font-weight:400;padding:.72rem .9rem;border:1px solid #cdd6e4;border-radius:10px;color:var(--ink);background:#fff;width:100%}
+  #resume-builder textarea,#rf-modal textarea{min-height:76px;resize:vertical}
+  #resume-builder .rf-entry{background:#f7f9fc;border:1px solid var(--line);border-radius:12px;padding:.9rem;margin-top:.8rem}
+  #resume-builder .rf-entry-head{display:flex;justify-content:space-between;align-items:center;color:var(--navy);font-size:.9rem;margin-bottom:.2rem}
+  #resume-builder .rf-add{width:100%;justify-content:center;margin-top:.8rem;background:#fff;color:var(--teal-d);border:1px dashed var(--teal);box-shadow:none;padding:.7rem 1rem;cursor:pointer;border-radius:12px;font:inherit;font-weight:600}
+  #resume-builder .rf-link{background:none;border:0;color:#b42318;font:inherit;cursor:pointer;font-weight:600;font-size:.82rem}
+  #resume-builder .rf-tips{margin-top:1.1rem;background:#f0fbf9;border:1px solid #bfe9e1;border-radius:12px;padding:.9rem 1rem}
+  #resume-builder .rf-tips h4{font-size:.92rem;color:var(--teal-d);margin-bottom:.35rem}
+  #resume-builder .rf-tips ul{margin-left:1.1rem;color:var(--ink);font-size:.88rem}
+  #resume-builder .rf-tips li{margin-bottom:.25rem}
+  #resume-builder .rf-tips .ok{color:var(--teal-d);font-weight:600;font-size:.9rem}
+  #resume-builder .rf-nav{display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-top:1.2rem;flex-wrap:wrap}
+  #resume-builder .rf-nav button{cursor:pointer}
+  #resume-builder .rf-back{background:#fff;color:var(--navy);border:1px solid #cdd6e4;box-shadow:none}
+  #resume-builder .rf-back:disabled{opacity:.45;cursor:default}
+  #resume-builder .rf-note{font-size:.8rem;color:var(--muted);margin-top:.9rem}
+  /* Preview: single-column resume (reads well in recruiter software) */
+  #resume-builder .rf-preview{position:sticky;top:96px}
+  #resume-builder .rf-preview-label{font-size:.8rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--aqua);margin-bottom:.7rem}
+  #resume-builder .rf-paper{background:#fff;color:#1d2433;border-radius:10px;box-shadow:0 30px 60px -30px rgba(0,0,0,.55);min-height:820px;padding:2.1rem 2.3rem 2.4rem}
+  #resume-builder .rf-name{font-size:27px;font-weight:800;color:#0b2545;letter-spacing:-.01em;line-height:1.15}
+  #resume-builder .rf-role{font-size:14px;color:#0b8f80;font-weight:600;margin-top:3px}
+  #resume-builder .rf-contact{font-size:12px;color:#4a5366;margin-top:8px;line-height:1.7}
+  #resume-builder .rf-empty{color:#9aa3b5;font-style:italic;font-weight:400}
+  #resume-builder .rf-h{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#0b2545;font-weight:800;border-bottom:1.5px solid #0b2545;padding-bottom:3px;margin:18px 0 9px}
+  #resume-builder .rf-item{margin-bottom:10px}
+  #resume-builder .rf-row{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+  #resume-builder .rf-row b{font-size:12.5px;color:#0b2545}
+  #resume-builder .rf-sub2{font-size:11.5px;color:#5b6478}
+  #resume-builder .rf-link{font-size:11.5px;color:#0b8f80;word-break:break-all}
+  #resume-builder .rf-paper p,#resume-builder .rf-paper li{font-size:12px;color:#1d2433;line-height:1.5}
+  #resume-builder .rf-paper p{margin-top:2px}
+  #resume-builder .rf-paper ul{margin-left:16px}
+  #resume-builder .rf-paper li{margin-bottom:2px}
+  #resume-builder .rf-skillline{font-size:12px;line-height:1.6}
+  #resume-builder .rf-paper-foot{padding:.9rem 1.4rem;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;background:#fff;border-radius:0 0 10px 10px}
+  #resume-builder .rf-paper-foot span{font-size:.8rem;color:var(--muted)}
+  #resume-builder .rf-paper-foot button{cursor:pointer}
+  @media (max-width:960px){
+    #resume-builder .rf-layout{grid-template-columns:1fr}
+    #resume-builder .rf-preview{position:static}
+    #resume-builder .rf-paper{min-height:0}
+  }
+  @media (max-width:600px){
+    #resume-builder .rf-grid2,#rf-modal .rf-grid2{grid-template-columns:1fr}
+    #resume-builder .rf-stepper{grid-template-columns:repeat(2,1fr)}
+  }
+
+  #resume-builder .rf-print-foot{display:none}
+  /* Lead modal (scoped) */
+  #rf-modal{position:fixed;inset:0;background:rgba(7,26,51,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:200}
+  #rf-modal.open{display:flex}
+  #rf-modal .rf-modal-card{background:#fff;border-radius:18px;padding:1.7rem;width:min(580px,100%);max-height:92vh;overflow:auto;position:relative}
+  #rf-modal h3{color:var(--navy);font-size:1.25rem;font-weight:800;margin-bottom:.3rem}
+  #rf-modal .rf-modal-card > p{color:var(--muted);font-size:.9rem}
+  #rf-modal form{background:none;border:0;padding:0;box-shadow:none;border-radius:0;display:block}
+  #rf-modal .rf-close{position:absolute;right:14px;top:8px;background:none;border:0;font-size:1.6rem;cursor:pointer;color:var(--muted);line-height:1}
+  #rf-modal .rf-consent{display:flex;gap:.6rem;align-items:flex-start;margin-top:1rem;font-size:.85rem;color:var(--ink);font-weight:500}
+  #rf-modal .rf-consent input{width:auto;margin-top:3px;padding:0}
+  #rf-modal .rf-msg{margin-top:.6rem;font-size:.88rem;color:#b42318;min-height:1em}
+  #rf-modal .rf-modal-actions{margin-top:1rem}
+  #rf-modal .rf-modal-actions button{cursor:pointer}
+  #rf-modal #rf-send-otp[hidden]{display:none}
+  #rf-modal .rf-err{color:#b42318;font-size:.78rem;font-weight:500;min-height:1em}
+  #rf-modal input[aria-invalid="true"]{border-color:#b42318;box-shadow:0 0 0 3px rgba(180,35,24,.12)}
+  #rf-modal input:disabled,#rf-modal select:disabled{background:#f4f7fb;color:#6b7385}
+  #rf-modal .rf-otp-box{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--line)}
+  #rf-modal .rf-otp-box[hidden]{display:none}
+  #rf-modal .rf-otp-row{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;margin-top:.9rem}
+  #rf-modal .rf-otp-row button{cursor:pointer}
+  #rf-modal .rf-link2{background:none;border:0;color:var(--teal-d);font:inherit;font-weight:600;cursor:pointer;padding:.5rem}
+  #rf-modal .rf-link2:disabled{color:#9aa3b5;cursor:default}
+
+  /* Print: only the resume page */
+  @media print{
+    body > *:not(#resume-builder){display:none!important}
+    #resume-builder{background:#fff!important;color:#000!important;padding:0!important;position:static!important}
+    #resume-builder::before{display:none}
+    #resume-builder .wrap{width:100%!important}
+    #resume-builder .rf-head,#resume-builder .rf-form-col,#resume-builder .rf-paper-foot,#resume-builder .rf-preview-label{display:none!important}
+    #resume-builder .rf-layout{display:block!important}
+    #resume-builder .rf-preview{position:static!important}
+    #rf-paper{box-shadow:none!important;border-radius:0!important;min-height:270mm!important;padding:0!important;display:flex!important;flex-direction:column!important}
+    #resume-builder .rf-print-foot{display:block!important;margin-top:auto!important;padding-top:10px;border-top:1px solid #e3e8f1;text-align:center;font-size:9px;color:rgba(11,37,69,.5)!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    @page{margin:10mm}
+  }
+  /* Nav keeps items on one line on mid-width screens */
+  @media (max-width:1240px){.menu{gap:1.2rem}.menu .btn{padding:.55rem .95rem}}
+  .menu a{white-space:nowrap}
+
+
+  /* ---------- Free ATS resume score ---------- */
+  #ats-scorer .ats-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:start}
+  #ats-scorer .ats-form label{display:block;font-size:.85rem;font-weight:600;color:var(--ink);margin-bottom:.9rem}
+  #ats-scorer .ats-form label span{display:block;margin-bottom:.35rem}
+  #ats-scorer .ats-form select,#ats-scorer .ats-form input{width:100%;padding:.8rem .9rem;border:1px solid var(--line);border-radius:10px;font:inherit;font-size:.92rem;color:var(--ink);background:#fff;box-sizing:border-box}
+  #ats-scorer .ats-panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:1.6rem;box-shadow:0 20px 40px -28px rgba(11,37,69,.35)}
+  #ats-scorer .ats-score{display:flex;align-items:center;gap:1.1rem;margin-bottom:1rem}
+  #ats-scorer .ats-ring{width:96px;height:96px;border-radius:50%;display:grid;place-items:center;flex:0 0 auto;font-size:1.8rem;font-weight:800;color:var(--navy);background:conic-gradient(var(--teal) var(--p,0%),var(--line) 0)}
+  #ats-scorer .ats-ring b{background:#fff;width:76px;height:76px;border-radius:50%;display:grid;place-items:center}
+  #ats-scorer ul.ats-list{list-style:none;margin:0;padding:0}
+  #ats-scorer ul.ats-list li{font-size:.9rem;padding:.5rem 0;border-bottom:1px solid var(--line);color:var(--ink)}
+  #ats-scorer ul.ats-list li.ok::before{content:"\2713  ";color:var(--teal-d);font-weight:800}
+  #ats-scorer ul.ats-list li.no::before{content:"\2717  ";color:#b42318;font-weight:800}
+  #ats-scorer .ats-tips{margin:1rem 0 0 1.1rem;font-size:.88rem;color:var(--muted)}
+  #ats-scorer .ats-tips li{margin-bottom:.35rem}
+  #ats-scorer .ats-note{font-size:.8rem;color:var(--muted);margin-top:.9rem}
+  #ats-scorer .ats-err{color:#b42318;font-size:.85rem;margin:.4rem 0 0;min-height:1em}
+  #ats-scorer .ats-lead{margin-top:1.2rem;padding-top:1.2rem;border-top:1px dashed var(--line)}
+  #ats-scorer .ats-lead h4{font-size:1rem;margin-bottom:.6rem}
+  #ats-scorer .ats-form .ats-consent{display:flex;gap:.55rem;align-items:flex-start;font-weight:500;font-size:.82rem;margin-bottom:.9rem}
+  #ats-scorer .ats-form .ats-consent input{width:auto;margin-top:3px}
+  #ats-scorer .ats-hidden{display:none}
+  @media (max-width:900px){#ats-scorer .ats-grid{grid-template-columns:1fr}}
+
+  /* Header spacing: keeps the logo and menu from crowding each other */
+  @media (max-width:1400px){
+    .menu{gap:1.05rem}
+    .menu a{font-size:.9rem}
+    .menu .btn{padding:.55rem 1rem;font-size:.88rem}
+    .logo{font-size:.98rem;gap:.6rem}
+    .logo-mark{width:34px;height:34px}
+  }
+  @media (max-width:1240px){.menu{gap:.85rem}}
+  header .logo{margin-right:1.5rem}
 </style>
 </head>
 <body>
@@ -260,6 +408,8 @@
     <ul class="menu" id="menu">
       <li><a href="#learning">Learning &amp; Career</a></li>
       <li><a href="#internships">Internships</a></li>
+      <li><a href="#resume-builder">Free Resume Builder</a></li>
+      <li><a href="#ats-scorer">Free ATS Check</a></li>
       <li><a href="#hr">HR &amp; Talent</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#insights">Insights</a></li>
@@ -372,6 +522,79 @@
         <li><span class="step-num">3</span><div><strong>Learn and get feedback</strong><span>Regular reviews to sharpen your skills and confidence.</span></div></li>
         <li><span class="step-num">4</span><div><strong>Complete and move forward</strong><span>Earn a completion certificate and career guidance.</span></div></li>
       </ol>
+    </div>
+  </div>
+</section>
+
+<!-- FREE RESUME BUILDER (fresher-first) -->
+<section id="resume-builder">
+  <div class="wrap">
+    <div class="rf-head">
+      <span class="eyebrow">Free resume builder</span>
+      <h2>Your first resume, built from college work.</h2>
+      <p>No work history yet? That is fine. Add your education, college projects and any training, and we will shape it into a resume that recruiters can read in under a minute. It is free.</p>
+      <span class="rf-tagline">Four short steps. Add GitHub and project links. Download as PDF.</span>
+    </div>
+
+    <div class="rf-layout">
+      <div class="rf-form-col">
+        <ol class="rf-stepper" aria-label="Resume steps">
+          <li><button class="rf-step is-active" type="button" data-rf-go="0" aria-current="step"><span class="rf-num">1</span>About you</button></li>
+          <li><button class="rf-step" type="button" data-rf-go="1"><span class="rf-num">2</span>Education</button></li>
+          <li><button class="rf-step" type="button" data-rf-go="2"><span class="rf-num">3</span>Projects</button></li>
+          <li><button class="rf-step" type="button" data-rf-go="3"><span class="rf-num">4</span>Skills</button></li>
+        </ol>
+
+        <div class="rf-pane" data-rf-pane="0"><h3>Tell us about you</h3><p class="rf-hint">Your name and contact details are needed to download. Recruiters use them to reach you.</p><div id="rf-p0"></div></div>
+        <div class="rf-pane" data-rf-pane="1" hidden><h3>Your education</h3><p class="rf-hint">Add your current course first. Include your CGPA or percentage if it is strong.</p><div id="rf-p1"></div></div>
+        <div class="rf-pane" data-rf-pane="2" hidden><h3>Projects and training</h3><p class="rf-hint">College projects, hackathons and internships all count. Paste a GitHub or demo link for each project so recruiters can see your work.</p><div id="rf-p2"></div></div>
+        <div class="rf-pane" data-rf-pane="3" hidden><h3>Skills, certificates and awards</h3><p class="rf-hint">List tools you can actually use. Add a link after a certificate if you have one. Achievements from college go below.</p><div id="rf-p3"></div></div>
+
+        <div class="rf-tips" id="rf-tips"></div>
+
+        <div class="rf-nav">
+          <button class="btn rf-back" id="rf-back" type="button">&larr; Back</button>
+          <button class="btn btn-primary" id="rf-next" type="button">Next <span class="arrow">&rarr;</span></button>
+        </div>
+        <p class="rf-note">Your details stay on this device until you download. Downloading asks for a few contact details so our team can help with your next step.</p>
+      </div>
+
+      <div class="rf-preview">
+        <div class="rf-preview-label">Live preview</div>
+        <div class="rf-paper" id="rf-paper"></div>
+        <div class="rf-paper-foot">
+          <span>Looks right? Download your resume as a PDF.</span>
+          <button class="btn btn-primary" id="rf-download" type="button">Download PDF</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FREE ATS RESUME SCORE -->
+<section id="ats-scorer" class="section alt">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="eyebrow">Free ATS check</span>
+      <h2>Will your resume get past the screening software?</h2>
+      <p>Upload your resume as a PDF or Word file. You get a score out of 100 with the exact things to fix, and the score is emailed to you.</p>
+    </div>
+    <div class="ats-grid">
+      <form class="ats-form" id="ats-form" novalidate>
+        <label><span>Full name *</span><input id="ats-name" name="name" placeholder="Your full name"></label>
+        <label><span>Email *</span><input id="ats-email" name="email" type="email" placeholder="you@example.com"></label>
+        <label><span>Your resume (PDF or Word .docx) *</span><input type="file" id="ats-file" accept=".pdf,.docx,.txt"></label>
+        <label class="ats-consent"><input type="checkbox" id="ats-consent"><span>I agree that High Velocity Consulting may store my resume and this score, email me the result, and contact me about courses, internships and career support.</span></label>
+        <button class="btn btn-primary" id="ats-check" type="submit">Get my ATS score</button>
+        <p class="ats-err" id="ats-err" role="status"></p>
+      </form>
+      <div class="ats-panel" aria-live="polite">
+        <div class="ats-score"><div class="ats-ring" id="ats-ring"><b id="ats-num">--</b></div>
+          <div><strong id="ats-grade">Your score will appear here</strong><div class="ats-note" id="ats-sub">Fill in the form and press the button.</div></div></div>
+        <ul class="ats-list" id="ats-list"></ul>
+        <ul class="ats-tips" id="ats-tips"></ul>
+        <p class="ats-note">This checks the text a screening tool reads. It cannot see layout, so keep tables, images and text boxes out of your resume.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -492,6 +715,8 @@
         <ul>
           <li><a href="#learning">Learning &amp; Career</a></li>
           <li><a href="#internships">Internships</a></li>
+          <li><a href="#resume-builder">Free Resume Builder</a></li>
+          <li><a href="#ats-scorer">Free ATS Check</a></li>
           <li><a href="#hr">HR &amp; Talent</a></li>
         </ul>
       </div>
@@ -611,6 +836,650 @@
       if (submitBtn) { submitBtn.innerText = originalText; submitBtn.disabled = false; }
     }
   });
+</script>
+<!-- Fresher resume builder lead modal -->
+<div id="rf-modal" role="dialog" aria-modal="true" aria-labelledby="rf-lead-title">
+  <div class="rf-modal-card">
+    <button class="rf-close" id="rf-close" type="button" aria-label="Close">&times;</button>
+    <h3 id="rf-lead-title">Almost there</h3>
+    <p>Tick the box below, then download your resume. Our team may contact you about training, internships and first-job support.</p>
+    <form id="rf-lead-form" novalidate>
+      <div class="rf-grid2" style="margin-top:12px">
+        <label class="rf-fld"><span>Full name *</span><input name="name" autocomplete="name" placeholder="Your full name"><small class="rf-err" data-rf-err="name"></small></label>
+        <label class="rf-fld"><span>Email *</span><input name="email" type="email" autocomplete="email" placeholder="you@example.com"><small class="rf-err" data-rf-err="email"></small></label>
+        <label class="rf-fld"><span>Phone * (10 digits)</span><input name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="9876543210"><small class="rf-err" data-rf-err="phone"></small></label>
+        <label class="rf-fld"><span>Graduation year</span><input name="year" inputmode="numeric" maxlength="4" placeholder="e.g. 2027"><small class="rf-err" data-rf-err="year"></small></label>
+        <label class="rf-fld"><span>College name *</span><input name="college" placeholder="Name of your college"><small class="rf-err" data-rf-err="college"></small></label>
+        <label class="rf-fld"><span>Course</span><input name="course" placeholder="e.g. B.E. Computer Science"></label>
+      </div>
+      <label class="rf-fld" style="margin-top:12px"><span>Area you are interested in</span>
+        <select name="domain">
+          <option value="">Select one</option>
+          <option>Web Development</option>
+          <option>Generative AI</option>
+          <option>Network Security</option>
+          <option>Cybersecurity</option>
+          <option>IT Audit and GRC</option>
+          <option>Cloud and DevOps</option>
+          <option>Not sure yet</option>
+        </select>
+      </label>
+      <label class="rf-consent">
+        <input type="checkbox" name="consent" required>
+        <span>I agree that High Velocity Consulting may store these details and contact me about courses, internships and career support. I can ask for my details to be removed at any time.</span>
+      </label>
+      <div class="rf-msg" id="rf-lead-msg" role="status"></div>
+      <div class="rf-modal-actions"><button class="btn btn-primary" id="rf-download-now" type="submit" disabled>Download resume</button></div>
+    </form>
+  </div>
+</div>
+
+<script>
+(function () {
+  // Same Apps Script endpoint as the enquiry form. Resume leads are routed by form_type.
+  const LEAD_ENDPOINT = "https://script.google.com/macros/s/AKfycbzE_L-Eufh__EwGnmMjhNWi8egtAkHsGvDw7Qw2yTntdrUNtwT3cFh-AafOlQuSznGYlg/exec";
+  const DRAFT_KEY = "hvc-fresher-resume-draft-v2";
+  const STEP_COUNT = 4;
+  const $ = id => document.getElementById(id);
+
+  const blank = {
+    personal: { name: "", title: "", email: "", phone: "", city: "", linkedin: "", github: "", portfolio: "" },
+    summary: "",
+    education: [{ school: "", degree: "", year: "", grade: "" }],
+    projects: [],
+    internships: [],
+    achievements: [],
+    skills: "",
+    certs: ""
+  };
+  const newEntry = {
+    education: () => ({ school: "", degree: "", year: "", grade: "" }),
+    projects: () => ({ name: "", tech: "", desc: "", link: "" }),
+    internships: () => ({ role: "", org: "", period: "", points: "", link: "" }),
+    achievements: () => ({ title: "", org: "", year: "", link: "" })
+  };
+
+  let state = load();
+  let step = 0;
+
+  function load() {
+    try {
+      const saved = JSON.parse(localStorage.getItem(DRAFT_KEY));
+      if (saved) return Object.assign(JSON.parse(JSON.stringify(blank)), saved);
+    } catch (e) {}
+    return JSON.parse(JSON.stringify(blank));
+  }
+  function save() {
+    try { localStorage.setItem(DRAFT_KEY, JSON.stringify(state)); } catch (e) {}
+  }
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  }
+  function getPath(obj, path) {
+    return path.split(".").reduce((o, k) => (o == null ? undefined : o[k]), obj);
+  }
+  function setPath(obj, path, val) {
+    const k = path.split(".");
+    let o = obj;
+    for (let i = 0; i < k.length - 1; i++) o = o[k[i]];
+    o[k[k.length - 1]] = val;
+  }
+  function lines(t) { return String(t || "").split("\n").map(s => s.trim()).filter(Boolean); }
+  function list(t, sep) { return String(t || "").split(sep).map(s => s.trim()).filter(Boolean); }
+
+  // ---------- Form fields ----------
+  function field(label, path, opts = {}) {
+    const v = getPath(state, path) ?? "";
+    const ph = esc(opts.ph || "");
+    const input = opts.area
+      ? `<textarea data-rf-path="${path}" placeholder="${ph}">${esc(v)}</textarea>`
+      : `<input type="${opts.type || "text"}" data-rf-path="${path}" value="${esc(v)}" placeholder="${ph}">`;
+    return `<label class="rf-fld"><span>${label}</span>${input}</label>`;
+  }
+  function listBlock(key, title, fields) {
+    const items = state[key].map((it, i) => `
+      <div class="rf-entry">
+        <div class="rf-entry-head"><b>${title} ${i + 1}</b>
+          <button class="rf-link" type="button" data-rf-remove="${key}" data-rf-i="${i}">Remove</button></div>
+        <div class="rf-grid2">${fields.map(([l, sk, o]) => field(l, `${key}.${i}.${sk}`, o)).join("")}</div>
+      </div>`).join("");
+    const empty = state[key].length === 0 ? `<p class="rf-hint" style="margin-top:.6rem">None added yet.</p>` : "";
+    return items + empty + `<button class="rf-add" type="button" data-rf-add="${key}">+ Add ${title.toLowerCase()}</button>`;
+  }
+
+  function renderPanes() {
+    $("rf-p0").innerHTML = `
+      <div class="rf-grid2">
+        ${field("Full name *", "personal.name", { ph: "e.g. Priya Sharma" })}
+        ${field("Target role", "personal.title", { ph: "e.g. Junior Web Developer" })}
+        ${field("Email *", "personal.email", { type: "email", ph: "e.g. you@example.com" })}
+        ${field("Phone *", "personal.phone", { type: "tel", ph: "e.g. 9876543210" })}
+        ${field("City", "personal.city", { ph: "e.g. Belagavi" })}
+        ${field("LinkedIn (optional)", "personal.linkedin", { ph: "e.g. linkedin.com/in/yourname" })}
+        ${field("GitHub (optional)", "personal.github", { ph: "e.g. github.com/yourname" })}
+        ${field("Portfolio or website (optional)", "personal.portfolio", { ph: "e.g. yourname.netlify.app" })}
+      </div>
+      ${field("A short intro about you", "summary", { area: true, ph: "e.g. Final-year computer science student who enjoys building small web apps. Looking for a first role in web development." })}`;
+
+    $("rf-p1").innerHTML = listBlock("education", "Education", [
+      ["College or school", "school"],
+      ["Degree or course", "degree"],
+      ["Year", "year", { ph: "2024 to 2027" }],
+      ["CGPA or percentage", "grade", { ph: "e.g. 8.2 CGPA" }]
+    ]);
+
+    $("rf-p2").innerHTML = `
+      <div class="rf-sub">Projects</div>
+      ${listBlock("projects", "Project", [
+        ["Project name", "name", { ph: "e.g. Library management system" }],
+        ["Tools used", "tech", { ph: "e.g. Python, MySQL, HTML" }],
+        ["What it does and your part", "desc", { area: true, ph: "Built a login system and a book search page for our college project." }],
+        ["Project link (GitHub or live demo)", "link", { ph: "github.com/yourname/library-system" }]
+      ])}
+      <div class="rf-sub">Internships, training or volunteering</div>
+      ${listBlock("internships", "Internship", [
+        ["Role or program", "role", { ph: "e.g. Intern, Python training" }],
+        ["Organisation", "org"],
+        ["Period", "period", { ph: "e.g. Jun 2026 to Jul 2026" }],
+        ["What you did (one per line)", "points", { area: true, ph: "Tested 20 pages for layout issues\nHelped prepare weekly reports" }],
+        ["Certificate or proof link (optional)", "link", { ph: "e.g. certificate link" }]
+      ])}`;
+
+    $("rf-p3").innerHTML = `
+      ${field("Skills (separate with commas)", "skills", { area: true, ph: "HTML, CSS, JavaScript, Excel, Communication, Teamwork" })}
+      ${field("Certifications and online courses (one per line, add a link after each if you have one)", "certs", { area: true, ph: "Python for Everybody (Coursera), certificate link\nCisco Networking Basics" })}
+      <div class="rf-sub">Achievements and activities</div>
+      ${listBlock("achievements", "Achievement", [
+        ["Achievement", "title", { ph: "e.g. Won first prize in the inter-college hackathon" }],
+        ["Event or college", "org", { ph: "e.g. XYZ Hackathon 2026" }],
+        ["Year", "year", { ph: "2026" }],
+        ["Link (optional)", "link", { ph: "Certificate, news post or photo link" }]
+      ])}`;
+  }
+
+  // ---------- Resume preview (single column) ----------
+  function renderPreview() {
+    const p = state.personal;
+    const contactItems = [p.email, p.phone, p.city, p.linkedin, p.github, p.portfolio].filter(Boolean).map(esc);
+    const contact = contactItems.join(" &nbsp;|&nbsp; ");
+    const section = (t, body) => body ? `<div class="rf-sec"><div class="rf-h">${t}</div>${body}</div>` : "";
+    const link = url => url ? `<div class="rf-link">${esc(url)}</div>` : "";
+
+    const summary = state.summary ? `<p>${esc(state.summary)}</p>` : "";
+
+    const edu = state.education.filter(x => x.school || x.degree).map(x => `
+      <div class="rf-item"><div class="rf-row"><b>${esc(x.degree)}</b><span class="rf-sub2">${esc(x.year)}</span></div>
+      <div class="rf-sub2">${esc(x.school)}${x.grade ? " | " + esc(x.grade) : ""}</div></div>`).join("");
+
+    const proj = state.projects.filter(x => x.name).map(x => `
+      <div class="rf-item"><div class="rf-row"><b>${esc(x.name)}</b><span class="rf-sub2">${esc(x.tech)}</span></div>
+      ${x.desc ? `<p>${esc(x.desc)}</p>` : ""}${link(x.link)}</div>`).join("");
+
+    const intern = state.internships.filter(x => x.role || x.org).map(x => `
+      <div class="rf-item"><div class="rf-row"><b>${esc(x.role)}${x.org ? ", " + esc(x.org) : ""}</b><span class="rf-sub2">${esc(x.period)}</span></div>
+      ${lines(x.points).length ? `<ul>${lines(x.points).map(l => `<li>${esc(l)}</li>`).join("")}</ul>` : ""}${link(x.link)}</div>`).join("");
+
+    const ach = state.achievements.filter(x => x.title).map(x => `
+      <div class="rf-item"><div class="rf-row"><b>${esc(x.title)}</b><span class="rf-sub2">${esc([x.org, x.year].filter(Boolean).join(", "))}</span></div>${link(x.link)}</div>`).join("");
+
+    const skills = list(state.skills, ",");
+    const skillLine = skills.length ? `<p class="rf-skillline">${skills.map(esc).join(" &middot; ")}</p>` : "";
+    const certs = lines(state.certs).map(c => `<li>${esc(c)}</li>`).join("");
+
+    $("rf-paper").innerHTML = `
+      <div class="rf-name">${esc(p.name) || '<span class="rf-empty">Your name</span>'}</div>
+      <div class="rf-role">${esc(p.title) || '<span class="rf-empty">Your target role</span>'}</div>
+      ${contact ? `<div class="rf-contact">${contact}</div>` : ""}
+      ${section("Profile", summary)}
+      ${section("Education", edu)}
+      ${section("Projects", proj)}
+      ${section("Internships and training", intern)}
+      ${section("Achievements", ach)}
+      ${section("Skills", skillLine)}
+      ${section("Certifications", certs ? `<ul>${certs}</ul>` : "")}
+      <div class="rf-print-foot">High Velocity Consulting | HR, Learning, Career and Internships</div>`;
+  }
+
+  // ---------- Tips for the current step ----------
+  function tipsFor(s) {
+    const t = [];
+    const p = state.personal;
+    if (s === 0) {
+      if (!p.name || !p.email || !p.phone) t.push("Name, email and phone are required to download.");
+      if (!p.github) t.push("Add your GitHub link. Recruiters check it for freshers, so it helps even with a few small repos.");
+      const words = list(state.summary, " ").length;
+      if (state.summary && words < 15) t.push("Give your intro two sentences: what you study and what you want to do next.");
+      if (words > 60) t.push("Keep the intro short. Recruiters skim, so three or four sentences is enough.");
+    }
+    if (s === 1) {
+      if (!state.education.some(x => x.school || x.degree)) t.push("Add your current course. It is the first thing recruiters look for in a fresher resume.");
+      if (state.education.some(x => x.school) && !state.education.some(x => x.grade)) t.push("Add your CGPA or percentage, especially if it is above 7.5 CGPA or 70 percent.");
+    }
+    if (s === 2) {
+      if (state.projects.length === 0 && state.internships.length === 0) t.push("No work yet? Add one or two college projects. Recruiters hire freshers on what they have built.");
+      state.projects.forEach(x => {
+        if (x.name && !x.link) t.push(`Add a GitHub or demo link for "${x.name}".`);
+        if (x.name && !x.tech) t.push(`Add the tools used in "${x.name}".`);
+      });
+      const pts = state.internships.flatMap(x => lines(x.points));
+      if (pts.length && !pts.some(l => /\d/.test(l))) t.push("Add a number to one line, such as pages, users or reports you handled.");
+    }
+    if (s === 3) {
+      if (list(state.skills, ",").length < 5) t.push("List at least five skills you can show, like tools, languages or software.");
+      if (!lines(state.certs).length) t.push("Free online courses count. Add one if you have finished it.");
+      if (state.achievements.length === 0) t.push("Add college achievements too, such as hackathon wins, club roles or sports awards.");
+    }
+    const body = t.length
+      ? `<ul>${t.map(x => `<li>${esc(x)}</li>`).join("")}</ul>`
+      : `<p class="ok">Looks good for this step.</p>`;
+    $("rf-tips").innerHTML = `<h4>Tip for this step</h4>${body}`;
+  }
+
+  // ---------- Step navigation ----------
+  function goto(n) {
+    step = Math.max(0, Math.min(STEP_COUNT - 1, n));
+    document.querySelectorAll("#resume-builder [data-rf-pane]").forEach(el => {
+      el.hidden = Number(el.dataset.rfPane) !== step;
+    });
+    document.querySelectorAll("#resume-builder [data-rf-go]").forEach(btn => {
+      const i = Number(btn.dataset.rfGo);
+      btn.classList.toggle("is-active", i === step);
+      btn.classList.toggle("is-done", i < step);
+      if (i === step) btn.setAttribute("aria-current", "step"); else btn.removeAttribute("aria-current");
+    });
+    $("rf-back").disabled = step === 0;
+    $("rf-next").innerHTML = step === STEP_COUNT - 1 ? 'Preview and download <span class="arrow">&rarr;</span>' : 'Next <span class="arrow">&rarr;</span>';
+    tipsFor(step);
+  }
+
+  // ---------- Events (scoped to the builder) ----------
+  document.addEventListener("input", e => {
+    const path = e.target.dataset && e.target.dataset.rfPath;
+    if (!path) return;
+    setPath(state, path, e.target.value);
+    save(); renderPreview(); tipsFor(step);
+  });
+  document.addEventListener("click", e => {
+    const go = e.target.closest("#resume-builder [data-rf-go]");
+    const add = e.target.closest("#resume-builder [data-rf-add]");
+    const rem = e.target.closest("#resume-builder [data-rf-remove]");
+    if (go) { goto(Number(go.dataset.rfGo)); return; }
+    if (add) {
+      const key = add.dataset.rfAdd;
+      state[key].push(newEntry[key]());
+      save(); renderPanes(); renderPreview(); tipsFor(step);
+    }
+    if (rem) {
+      state[rem.dataset.rfRemove].splice(Number(rem.dataset.rfI), 1);
+      save(); renderPanes(); renderPreview(); tipsFor(step);
+    }
+  });
+
+  $("rf-back").addEventListener("click", () => goto(step - 1));
+  $("rf-next").addEventListener("click", () => {
+    if (step < STEP_COUNT - 1) goto(step + 1);
+    else startDownload();
+  });
+
+  // ---------- Validation ----------
+  const RULES = {
+    name: v => (v.length >= 2 && /^[A-Za-z][A-Za-z .'-]*$/.test(v)) ? "" : "Enter your full name, using letters only.",
+    email: v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v) ? "" : "Enter a valid email address.",
+    phone: v => /^\d{10}$/.test(v) ? "" : "Enter a 10-digit mobile number.",
+    college: v => v.length >= 3 ? "" : "College name is required.",
+    year: v => (!v || /^20[2-4]\d$/.test(v)) ? "" : "Enter a year like 2027."
+  };
+  const LEAD_FIELDS = ["name", "email", "phone", "college", "year"];
+  const cleanPhone = v => String(v || "").replace(/[\s-]/g, "");
+
+  const modal = $("rf-modal");
+  const leadForm = $("rf-lead-form");
+  const leadMsg = $("rf-lead-msg");
+  const dlBtn = $("rf-download-now");
+  let pendingWin = null;
+
+  const input = n => leadForm.querySelector('[name="' + n + '"]');
+  function readField(n) {
+    const v = input(n).value.trim();
+    return n === "phone" ? cleanPhone(v) : v;
+  }
+  function checkField(n) {
+    const err = RULES[n](readField(n));
+    leadForm.querySelector('[data-rf-err="' + n + '"]').textContent = err;
+    input(n).setAttribute("aria-invalid", err ? "true" : "false");
+    return !err;
+  }
+  function checkAllFields() { return LEAD_FIELDS.map(checkField).every(Boolean); }
+  function contactOkFromState() {
+    const p = state.personal;
+    return !RULES.name(p.name.trim()) && !RULES.email(p.email.trim()) && !RULES.phone(cleanPhone(p.phone));
+  }
+
+  // ---------- Lead form helpers ----------
+  function setMsg(t, ok) { leadMsg.textContent = t; leadMsg.style.color = ok ? "#0b8f80" : "#b42318"; }
+  function setBusy(btn, busy, label) { btn.disabled = busy; btn.textContent = label; }
+  async function callLead(payload) {
+    // text/plain keeps this a simple request, so the browser can read the JSON reply.
+    const res = await fetch(LEAD_ENDPOINT, {
+      method: "POST",
+      headers: { "Content-Type": "text/plain;charset=utf-8" },
+      body: JSON.stringify(payload)
+    });
+    return res.json();
+  }
+  const networkError = () => "Could not reach the server. Check your internet connection and try again.";
+
+  async function submitLead() {
+    setMsg("", true);
+    if (!checkAllFields()) { setMsg("Please correct the highlighted fields.", false); return; }
+    if (!input("consent").checked) { setMsg("Please tick the consent box to continue.", false); return; }
+    pendingWin = window.open("", "_blank");
+    setBusy(dlBtn, true, "Preparing your resume...");
+    try {
+      await saveLead();
+    } catch (err) {
+      // No connection or server error: still let the student download the resume.
+      console.error("Resume lead error:", err);
+      deliverResume();
+    } finally {
+      setBusy(dlBtn, false, "Download resume");
+    }
+  }
+
+  function buildResumeDoc() {
+    const css = Array.from(document.querySelectorAll("style")).map(x => x.textContent).join("\n");
+    return '<!doctype html><html><head><meta charset="utf-8"><title> </title><style>' + css +
+      ' #rf-paper .rf-print-foot{display:block!important}</style></head><body>' +
+      '<div id="resume-builder">' + $("rf-paper").outerHTML + '</div>' +
+      '<scr' + 'ipt>window.addEventListener("load",function(){setTimeout(function(){window.print();},500);});</scr' + 'ipt>' +
+      '</body></html>';
+  }
+
+  async function saveLead() {
+    const r = await callLead({
+      form_type: "resume_builder",
+      timestamp: new Date().toISOString(),
+      name: readField("name"),
+      email: readField("email"),
+      phone: readField("phone"),
+      year: readField("year"),
+      college: readField("college"),
+      course: readField("course"),
+      domain: input("domain").value,
+      consent: "yes",
+      page: location.href,
+      file_name: "Resume - " + readField("name").replace(/[^A-Za-z .-]/g, "").trim() + ".pdf",
+      resume_html: buildResumeDoc()
+    });
+    // The old script replies {result:"success"} or {result:"error", error}; the new one replies {ok:true}.
+    // If the save fails, the student still gets the resume. The error is logged for debugging.
+    if (!(r.ok || r.result === "success")) {
+      console.error("Resume lead failed:", r);
+    }
+    deliverResume();
+  }
+
+  // Opens the resume in a clean window and starts the print dialog, where the student picks "Save as PDF".
+  function deliverResume() {
+    modal.classList.remove("open");
+    const w = pendingWin;
+    pendingWin = null;
+    if (w && !w.closed) {
+      w.document.open();
+      w.document.write(buildResumeDoc());
+      w.document.close();
+      return;
+    }
+    setTimeout(() => {
+      const prevTitle = document.title;
+      document.title = " ";
+      window.print();
+      document.title = prevTitle;
+    }, 250);
+  }
+
+  // ---------- Download: check details, then the lead form ----------
+  function startDownload() {
+    if (!contactOkFromState()) {
+      goto(0);
+      $("resume-builder").scrollIntoView({ behavior: "smooth", block: "start" });
+      alert("Please add a valid name, email and 10-digit phone number first.");
+      return;
+    }
+    const ed = state.education.find(x => x.school.trim()) || state.education[0];
+    if (!ed.school || ed.school.trim().length < 3) {
+      goto(1);
+      $("resume-builder").scrollIntoView({ behavior: "smooth", block: "start" });
+      alert("Please add your college name first.");
+      return;
+    }
+    input("name").value = state.personal.name;
+    input("email").value = state.personal.email;
+    input("phone").value = state.personal.phone;
+    input("college").value = ed.school;
+    input("course").value = ed.degree || "";
+    input("year").value = ed.year || "";
+    input("consent").checked = false;
+    dlBtn.disabled = true;
+    setMsg("", true);
+    modal.classList.add("open");
+  }
+
+  input("consent").addEventListener("change", () => { dlBtn.disabled = !input("consent").checked; });
+  $("rf-download").addEventListener("click", startDownload);
+  $("rf-close").addEventListener("click", () => modal.classList.remove("open"));
+  modal.addEventListener("click", e => { if (e.target === modal) modal.classList.remove("open"); });
+  leadForm.addEventListener("focusout", e => { if (RULES[e.target.name]) checkField(e.target.name); });
+  leadForm.addEventListener("input", e => { if (RULES[e.target.name]) checkField(e.target.name); });
+  leadForm.addEventListener("submit", e => { e.preventDefault(); submitLead(); });
+
+  renderPanes();
+  renderPreview();
+  goto(0);
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+<script>
+(function () {
+  const ATS_ENDPOINT = "https://script.google.com/macros/s/AKfycbzE_L-Eufh__EwGnmMjhNWi8egtAkHsGvDw7Qw2yTntdrUNtwT3cFh-AafOlQuSznGYlg/exec";
+  const $ = id => document.getElementById(id);
+
+  const KEYWORDS = {
+    general: ["communication", "teamwork", "problem solving", "excel", "python", "project", "leadership", "microsoft office"],
+    web: ["html", "css", "javascript", "react", "node", "git", "api", "responsive", "bootstrap", "database"],
+    ai: ["python", "machine learning", "llm", "prompt", "openai", "pandas", "nlp", "tensorflow", "data", "model"],
+    netsec: ["firewall", "vpn", "tcp", "ids", "wireshark", "linux", "network", "siem", "routing", "switching"],
+    cyber: ["vulnerability", "penetration", "owasp", "soc", "incident", "siem", "encryption", "linux", "threat", "nmap"],
+    grc: ["audit", "compliance", "risk", "controls", "iso 27001", "sox", "governance", "internal control", "policy", "gdpr"],
+    cloud: ["aws", "azure", "docker", "kubernetes", "ci/cd", "linux", "terraform", "jenkins", "git", "monitoring"]
+  };
+  const VERBS = ["built", "developed", "designed", "implemented", "created", "managed", "led", "improved", "analysed", "analyzed", "automated", "deployed", "tested", "researched", "organised", "organized", "launched", "reduced", "increased"];
+
+  if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+
+  if (window.pdfjsLib) pdfjsLib.GlobalWorkerOptions.workerSrc = "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
+
+  function score(text, domain) {
+    const t = text.toLowerCase();
+    const words = (text.match(/\S+/g) || []).length;
+    const checks = [];
+    const add = (ok, pts, label, tip) => checks.push({ ok: ok, pts: pts, label: label, tip: tip });
+
+    // Contact (20)
+    add(/[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}/i.test(text), 10, "Email address", "Add a professional email address at the top.");
+    add(/(\+91[\s-]?)?[6-9]\d{9}|\b\d{5}[\s-]\d{5}\b/.test(text), 5, "Phone number", "Add your mobile number at the top.");
+    add(/linkedin\.com|github\.com|portfolio|\.netlify\.app|\.vercel\.app/i.test(text), 5, "LinkedIn, GitHub or portfolio link", "Add your LinkedIn and GitHub links.");
+
+    // Sections (35)
+    add(/\b(summary|profile|objective|about me)\b/i.test(text), 7, "Summary or profile section", "Add a 2 to 3 line summary about your goal and skills.");
+    add(/\beducation\b|\bb\.?\s?e\b|\bb\.?\s?tech\b|\bbca\b|\bbsc\b|\bmca\b|\bdiploma\b/i.test(text), 7, "Education section", "Add a clear Education section with college, course and year.");
+    add(/\b(experience|internships?|work history|employment)\b/i.test(text), 7, "Experience or internship section", "Add internships, training or part-time work, even short ones.");
+    add(/\bprojects?\b/i.test(text), 7, "Projects section", "Add 2 or 3 college or personal projects with what you built.");
+    add(/\bskills?\b|\bcore competencies\b/i.test(text), 7, "Skills section", "Add a Skills section with tools and languages you know.");
+
+    // Keywords for the chosen job (20)
+    const list = KEYWORDS[domain] || KEYWORDS.general;
+    const found = list.filter(k => t.indexOf(k) !== -1);
+    const missing = list.filter(k => found.indexOf(k) === -1);
+    checks.push({ ok: found.length >= 4, pts: Math.min(20, found.length * 4),
+      label: "Job keywords (" + found.length + " of " + list.length + " found)",
+      tip: "Use the exact skill names from the job posting, such as " + missing.slice(0, 4).join(", ") + "." });
+
+    // Numbers in achievements (10)
+    const nums = (text.match(/\d+\s?%|\d+\+|\b\d{1,3}(,\d{3})*\b/g) || []).length;
+    add(nums >= 3, nums >= 3 ? 10 : (nums >= 1 ? 5 : 0), "Numbers in achievements (" + nums + " found)",
+      "Add numbers to your work, like 'tested 20 pages' or 'improved speed by 30%'.");
+
+    // Length (10)
+    const goodLen = words >= 300 && words <= 800;
+    add(goodLen, goodLen ? 10 : ((words >= 150 && words <= 1000) ? 5 : 0), "Length (" + words + " words)",
+      words < 300 ? "Your resume is short. Add projects, training or coursework." : "Keep it to one page, around 300 to 700 words.");
+
+    // Action verbs (5)
+    const verbs = VERBS.filter(v => new RegExp("\\b" + v + "\\b", "i").test(text)).length;
+    add(verbs >= 4, verbs >= 4 ? 5 : (verbs >= 1 ? 3 : 0), "Action verbs (" + verbs + " found)",
+      "Start each bullet with an action verb such as built, designed or managed.");
+
+    const total = Math.min(100, checks.reduce((a, c) => a + c.pts, 0));
+    return { total: total, checks: checks, words: words };
+  }
+
+  let lastResult = null;
+
+  function render(res, domainName) {
+    $("ats-num").textContent = res.total;
+    $("ats-ring").style.setProperty("--p", res.total + "%");
+    $("ats-grade").textContent = res.total >= 80 ? "Strong resume" : res.total >= 60 ? "Good, but can improve" : "Needs work before you apply";
+    $("ats-sub").textContent = "Checked against: " + domainName + ".";
+    const list = $("ats-list");
+    list.innerHTML = "";
+    res.checks.forEach(c => {
+      const li = document.createElement("li");
+      li.className = c.ok ? "ok" : "no";
+      li.textContent = c.label + " (" + c.pts + " pts)";
+      list.appendChild(li);
+    });
+    const tips = $("ats-tips");
+    tips.innerHTML = "";
+    res.checks.filter(c => !c.ok).slice(0, 5).forEach(c => {
+      const li = document.createElement("li");
+      li.textContent = c.tip;
+      tips.appendChild(li);
+    });
+  }
+
+  // Reads the text from the uploaded file: PDF (pdf.js), Word .docx (mammoth) or plain text.
+  async function readResume(file) {
+    const name = file.name.toLowerCase();
+    if (name.endsWith(".pdf")) {
+      if (!window.pdfjsLib) throw new Error("pdf library missing");
+      const pdf = await pdfjsLib.getDocument({ data: await file.arrayBuffer() }).promise;
+      let out = "";
+      for (let p = 1; p <= pdf.numPages; p++) {
+        const page = await pdf.getPage(p);
+        const tc = await page.getTextContent();
+        out += tc.items.map(it => it.str + (it.hasEOL ? "\n" : " ")).join("") + "\n";
+      }
+      if (out.trim().split(/\s+/).filter(Boolean).length >= 20) return out;
+
+      // Picture-only PDF (no text layer): read each page as a picture with OCR
+      if (!window.Tesseract) throw new Error("ocr library missing");
+      const pages = Math.min(pdf.numPages, 4);
+      let ocr = "";
+      for (let p = 1; p <= pages; p++) {
+        $("ats-check").textContent = "Reading picture PDF, page " + p + " of " + pages + "...";
+        const page = await pdf.getPage(p);
+        const vp = page.getViewport({ scale: 2 });
+        const canvas = document.createElement("canvas");
+        canvas.width = vp.width;
+        canvas.height = vp.height;
+        await page.render({ canvasContext: canvas.getContext("2d"), viewport: vp }).promise;
+        const res = await Tesseract.recognize(canvas, "eng");
+        ocr += res.data.text + "\n";
+      }
+      return ocr;
+    }
+    if (name.endsWith(".docx")) {
+      if (!window.mammoth) throw new Error("word library missing");
+      const r = await mammoth.extractRawText({ arrayBuffer: await file.arrayBuffer() });
+      return r.value;
+    }
+    if (name.endsWith(".txt")) return await file.text();
+    throw new Error("unsupported file");
+  }
+
+  function fileToBase64(file) {
+    return new Promise((resolve, reject) => {
+      const r = new FileReader();
+      r.onload = () => resolve(String(r.result).split(",")[1] || "");
+      r.onerror = reject;
+      r.readAsDataURL(file);
+    });
+  }
+
+  $("ats-form").addEventListener("submit", async e => {
+    e.preventDefault();
+    const err = $("ats-err");
+    const btn = $("ats-check");
+    err.textContent = "";
+    const name = $("ats-name").value.trim();
+    const email = $("ats-email").value.trim();
+    const file = $("ats-file").files[0];
+    if (name.length < 2) { err.textContent = "Please enter your full name."; return; }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) { err.textContent = "Please enter a valid email address."; return; }
+    if (!file) { err.textContent = "Please upload your resume (PDF or Word)."; return; }
+    if (file.size > 5 * 1024 * 1024) { err.textContent = "That file is over 5 MB. Please upload a smaller file."; return; }
+    if (!$("ats-consent").checked) { err.textContent = "Please tick the consent box to continue."; return; }
+
+    btn.disabled = true; btn.textContent = "Reading your resume...";
+    try {
+      const text = await readResume(file);
+      const words = text.split(/\s+/).filter(Boolean).length;
+      if (words === 0) {
+        err.textContent = "This file has no readable text. It is probably blank or made only of images. Open it and check that you can select the text, then upload again.";
+        return;
+      }
+      if (words < 40) {
+        err.textContent = "We could only read " + words + " words from this file. If your resume is a scanned image or a designed template, save it as a Word file and upload again.";
+        return;
+      }
+      lastResult = score(text, "general");
+      render(lastResult, "general fresher role");
+
+      btn.textContent = "Sending your score...";
+      const b64 = await fileToBase64(file);
+      const res = await fetch(ATS_ENDPOINT, {
+        method: "POST",
+        headers: { "Content-Type": "text/plain;charset=utf-8" },
+        body: JSON.stringify({
+          form_type: "ats_scorer",
+          timestamp: new Date().toISOString(),
+          name: name, email: email, consent: "yes",
+          domain: "general",
+          score: lastResult.total,
+          words: lastResult.words,
+          passed: lastResult.checks.filter(c => c.ok).map(c => c.label).join("; "),
+          missing: lastResult.checks.filter(c => !c.ok).map(c => c.label).join("; "),
+          page: location.href,
+          file_name: file.name,
+          file_b64: b64
+        })
+      });
+      const r = await res.json();
+      err.textContent = (r.ok || r.result === "success")
+        ? "Done. Your score has been emailed to " + email + "."
+        : "Your score is shown here, but we could not email it. Please try again.";
+    } catch (e) {
+      console.error("ATS read error:", e);
+      const why = (e && e.message) ? e.message : String(e);
+      err.textContent = "Could not read this file (" + why + "). Please try a Word (.docx) file, or a PDF saved from Word or Google Docs.";
+    } finally {
+      btn.disabled = false; btn.textContent = "Get my ATS score";
+    }
+  });
+})();
 </script>
 </body>
 </html>
